@@ -1,2 +1,1 @@
-# deb-ab
-shown as seen
+Banner Ads Script
